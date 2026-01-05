@@ -1,0 +1,9 @@
+{
+    "name": "InfluxDB",
+    "longDescription": "<p>InfluxDB is an open-source time series database designed to handle high write and query loads. It's perfect for storing and analyzing metrics, events, and real-time analytics. InfluxDB 2.x includes a powerful web-based UI for data exploration, visualization, and management, along with built-in task scheduling and alerting capabilities.</p>",
+    "description": "A high-performance time series database built for monitoring, IoT, and real-time analytics. Store metrics, events, and perform powerful analytics with an intuitive web interface.",
+    "tags": ["database", "time-series", "monitoring", "analytics", "self-hosted"],
+    "repository": "https://github.com/influxdata/influxdb",
+    "image": "https://hub.docker.com/_/influxdb",
+    "supported_architectures": ["amd64", "arm64"]
+}
